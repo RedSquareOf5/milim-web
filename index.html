@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>milim — Gizlilik Politikası &amp; Destek | PANGRAM STUDIO</title>
+  <style>
+    :root {
+      --bg: #F6F3EC;
+      --surface: #ECE8DE;
+      --ink: #141517;
+      --muted: #6C6960;
+      --hairline: rgba(20, 21, 23, 0.12);
+      --accent: #D93B1D;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Avenir Next", sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 48px 24px 80px; }
+    header {
+      display: flex; align-items: center; justify-content: space-between;
+      padding-bottom: 24px; border-bottom: 1px solid var(--hairline);
+    }
+    .brand { font-size: 16px; font-weight: 600; letter-spacing: 0.18em; }
+    .lang-switch { display: flex; gap: 6px; background: var(--surface); padding: 4px; border-radius: 10px; }
+    .lang-btn {
+      border: none; background: transparent; color: var(--muted);
+      font-size: 12px; font-weight: 600; padding: 6px 12px; border-radius: 7px; cursor: pointer;
+    }
+    .lang-btn.active { background: var(--bg); color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,0.08); }
+    h1 { font-size: 32px; letter-spacing: -0.02em; margin: 36px 0 8px; line-height: 1.2; }
+    .sub { color: var(--muted); font-size: 14px; margin: 0 0 32px; font-family: ui-monospace, Menlo, monospace; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: rgba(26, 122, 66, 0.11); color: #1A7A42;
+      padding: 8px 14px; border-radius: 999px; font-size: 13px; font-weight: 600;
+      margin-bottom: 28px;
+    }
+    section { margin-bottom: 30px; }
+    h2 { font-size: 18px; margin: 0 0 10px; letter-spacing: -0.01em; }
+    p, li { font-size: 15px; color: #2B2C30; }
+    ul { padding-left: 20px; margin: 8px 0; }
+    li { margin-bottom: 8px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--hairline);
+      border-radius: 18px; padding: 22px 24px; margin-top: 12px;
+    }
+    .support-link {
+      display: inline-flex; align-items: center; gap: 10px; margin-top: 12px;
+      background: #141517; color: #F6F3EC; text-decoration: none;
+      padding: 12px 20px; border-radius: 14px; font-size: 14px; font-weight: 600;
+    }
+    footer {
+      margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--hairline);
+      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px;
+    }
+    .pg-mark {
+      font-family: "Avenir Next", "Futura", sans-serif; font-weight: 600;
+      font-size: 12px; letter-spacing: 0.22em;
+      background: linear-gradient(90deg, #FB6626 0%, #F97B26 22%, #A73F70 45%, #603294 65%, #4F37C3 84%, #523DBC 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">milim</div>
+      <div class="lang-switch">
+        <button id="btnTr" class="lang-btn active" onclick="setLang('tr')">TR</button>
+        <button id="btnEn" class="lang-btn" onclick="setLang('en')">EN</button>
+      </div>
+    </header>
+
+    <!-- TURKISH -->
+    <main id="langTr">
+      <h1>Gizlilik Politikası ve Destek</h1>
+      <p class="sub">SON GÜNCELLEME: ARALIK 2026 · PANGRAM STUDIO</p>
+      <div class="badge">● Sıfır Veri Toplama — %100 Cihaz İçi Çalışır</div>
+
+      <section>
+        <h2>1. Hangi Verileri Topluyoruz?</h2>
+        <p><strong>Hiçbir kişisel verinizi toplamıyor, saklamıyor, satmıyor veya üçüncü taraflarla paylaşmıyoruz.</strong> milim tamamen çevrimdışı ve cihaz içi çalışır. Üyelik, takip piksel kodu, reklam SDK’sı veya harici analitik bulunmaz.</p>
+      </section>
+
+      <section>
+        <h2>2. Cihaz İçi Kayıtlar</h2>
+        <p>Ekran kalibrasyonu (px/cm), kişisel algı sapma profiliniz, seri rekorlarınız ve tema tercihleriniz yalnızca kendi cihazınızda (iOS <code>UserDefaults</code> ve yerel Uygulama Grubu içinde) saklanır. Uygulamayı sildiğinizde tüm kayıtlar kalıcı olarak silinir.</p>
+      </section>
+
+      <section>
+        <h2>3. Sistem İzinleri Neden İstenir?</h2>
+        <ul>
+          <li><strong>Kamera (İsteğe bağlı):</strong> Yalnızca <em>Arkadaşlarınla Kapış</em> modunda arkadaşınızın oluşturduğu QR kodunu taramak için kullanılır. Görüntü kaydedilmez veya dışarı aktarılmaz.</li>
+          <li><strong>Yerel Ağ (İsteğe bağlı):</strong> Yakındaki iki iPhone’un sunucu olmadan doğrudan eşleşerek (MultipeerConnectivity) canlı düello yapması için kullanılır.</li>
+          <li><strong>Hareket Sensörü / Jiroskop (İsteğe bağlı):</strong> Eğim testinde cihazın gerçek fiziksel açısını ölçmek için anlık olarak okunur.</li>
+          <li><strong>Bildirimler (İsteğe bağlı):</strong> Ayarlardan açtığınız takdirde yalnızca cihaz içi yerel akşam hatırlatıcısı gönderir.</li>
+        </ul>
+      </section>
+
+      <section id="support">
+        <h2>4. Destek ve İletişim</h2>
+        <div class="card">
+          <p style="margin:0;">Hata bildirimi, özellik önerisi veya gizlilik sorularınız için doğrudan <strong>PANGRAM STUDIO</strong> ile iletişime geçebilirsiniz.</p>
+          <a class="support-link" href="https://instagram.com/pangram_studio" target="_blank" rel="noopener noreferrer">
+            @pangram_studio (Instagram) →
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- ENGLISH -->
+    <main id="langEn" class="hidden">
+      <h1>Privacy Policy &amp; Support</h1>
+      <p class="sub">LAST UPDATED: DECEMBER 2026 · PANGRAM STUDIO</p>
+      <div class="badge">● Zero Data Collection — 100% On-Device</div>
+
+      <section>
+        <h2>1. Data We Collect</h2>
+        <p><strong>We do not collect, transmit, sell, or share any personal data.</strong> milim runs completely on-device with no user accounts, no advertising SDKs, and no third-party analytics or tracking.</p>
+      </section>
+
+      <section>
+        <h2>2. Local On-Device Storage</h2>
+        <p>Your screen calibration, personal sensory bias profile, streaks, and appearance preferences are stored exclusively on your device via iOS <code>UserDefaults</code> (and the local App Group container shared with your Home Screen widget). Deleting the app permanently removes all stored data.</p>
+      </section>
+
+      <section>
+        <h2>3. Optional Hardware Permissions</h2>
+        <ul>
+          <li><strong>Camera:</strong> Used solely to scan a friend’s QR room code in Duel mode. Camera frames are never saved or uploaded.</li>
+          <li><strong>Local Network:</strong> Used solely for serverless peer-to-peer live duels between nearby iPhones via Apple MultipeerConnectivity.</li>
+          <li><strong>Motion &amp; Gyroscope:</strong> Used in real time to measure physical device tilt during the Angle challenge.</li>
+          <li><strong>Notifications:</strong> Strictly opt-in local daily reminders scheduled on-device via UNUserNotificationCenter.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>4. Support &amp; Contact</h2>
+        <div class="card">
+          <p style="margin:0;">For bug reports, feedback, or privacy inquiries, please reach out directly to <strong>PANGRAM STUDIO</strong>.</p>
+          <a class="support-link" href="https://instagram.com/pangram_studio" target="_blank" rel="noopener noreferrer">
+            @pangram_studio (Instagram) →
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span class="pg-mark">PANGRAM STUDIO</span>
+      <span style="font-size:12px;color:var(--muted);">© 2026 PANGRAM STUDIO · milim</span>
+    </footer>
+  </div>
+  <script>
+    function setLang(l) {
+      document.getElementById('langTr').classList.toggle('hidden', l !== 'tr');
+      document.getElementById('langEn').classList.toggle('hidden', l !== 'en');
+      document.getElementById('btnTr').classList.toggle('active', l === 'tr');
+      document.getElementById('btnEn').classList.toggle('active', l === 'en');
+      document.documentElement.lang = l;
+    }
+    if ((navigator.language || '').toLowerCase().startsWith('en')) setLang('en');
+  </script>
+</body>
+</html>
